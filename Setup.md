@@ -1,4 +1,4 @@
-# Installation
+## Installation
 
 This project uses Python 3 and requires the following libraries:
 
