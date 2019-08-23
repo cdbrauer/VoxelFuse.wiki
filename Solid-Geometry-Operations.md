@@ -31,7 +31,7 @@ Example -- Adding a voxel containing material 1 and a voxel containing material 
 1. Voxel A = [1, 0, 1, 0, 0]
 2. Voxel B = [1, 0, 0, 0, 1]
 3. A + B = [1, 0, 1, 0, 1]
-4. Scale Result (see below) &rarr; [1, 0, 0.5, 0, 0.5]
+4. Scale Result (see [Cleanup Operations](https://github.com/Team-Automata/Multi-Material-Manufacturing-Process-Planning-Tools/wiki/Cleanup-Operations)) &rarr; [1, 0, 0.5, 0, 0.5]
 
 This operation can also be applied using the + operator.
 
@@ -49,7 +49,7 @@ Example -- Subtracting a voxel containing material 3 from the result of the addi
 1. Voxel A = [1, 0, 0.5, 0, 0.5]
 2. Voxel B = [1, 0, 0, 0, 1]
 3. A - B = [1, 0, 0.5, 0, -0.5]
-4. Scale Result (see below) &rarr; [1, 0, 0.5, 0, 0]
+4. Scale Result (see [Cleanup Operations](https://github.com/Team-Automata/Multi-Material-Manufacturing-Process-Planning-Tools/wiki/Cleanup-Operations)) &rarr; [1, 0, 0.5, 0, 0]
 
 This operation can also be applied using the - operator.
 
