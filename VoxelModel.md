@@ -15,5 +15,5 @@ Initialized from a model data array and xyz location coordinates. Each model als
 3. [Isolation/Masking Operations](https://github.com/Team-Automata/Multi-Material-Manufacturing-Process-Planning-Tools/wiki/Isolation-and-Masking-Operations)
 4. [Solid Geometry Operations](https://github.com/Team-Automata/Multi-Material-Manufacturing-Process-Planning-Tools/wiki/Solid-Geometry-Operations)
 5. [Material Interface Modification](https://github.com/Team-Automata/Multi-Material-Manufacturing-Process-Planning-Tools/wiki/Material-Interface-Modification)
-6. Cleanup Operations
-7. Manufacturing Features
+6. [Cleanup Operations](https://github.com/Team-Automata/Multi-Material-Manufacturing-Process-Planning-Tools/wiki/Cleanup-Operations)
+7. [Manufacturing Features](https://github.com/Team-Automata/Multi-Material-Manufacturing-Process-Planning-Tools/wiki/Manufacturing-Features)
