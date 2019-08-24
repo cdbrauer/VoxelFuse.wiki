@@ -16,3 +16,4 @@ Created as part of a research project with [IDEAlab](http://idealab.asu.edu) at 
 	7. [Manufacturing Features](https://github.com/Team-Automata/Multi-Material-Manufacturing-Process-Planning-Tools/wiki/Manufacturing-Features)
 3. [Mesh](https://github.com/Team-Automata/Multi-Material-Manufacturing-Process-Planning-Tools/wiki/Mesh)
 4. [Plot](https://github.com/Team-Automata/Multi-Material-Manufacturing-Process-Planning-Tools/wiki/Plot)
+5. [Example Program Structure](https://github.com/Team-Automata/Multi-Material-Manufacturing-Process-Planning-Tools/wiki/Example-Program-Structure)
