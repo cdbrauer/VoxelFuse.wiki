@@ -1,4 +1,5 @@
 ## Contents
+[Home](https://github.com/Team-Automata/Multi-Material-Manufacturing-Process-Planning-Tools/wiki)
 1. [Setup](https://github.com/Team-Automata/Multi-Material-Manufacturing-Process-Planning-Tools/wiki/Setup)
 2. [Voxel Model](https://github.com/Team-Automata/Multi-Material-Manufacturing-Process-Planning-Tools/wiki/VoxelModel)
 	1. [Class Methods](https://github.com/Team-Automata/Multi-Material-Manufacturing-Process-Planning-Tools/wiki/VoxelModel-Class-Methods)
