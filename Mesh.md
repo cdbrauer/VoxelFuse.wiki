@@ -6,11 +6,15 @@ Initialized from arrays containing model data, mesh vertices, mesh colors, and m
         self.tris = tris
         self.model = input_model
 
+***
+
 ### fromVoxelModel(cls, voxel_model)
 
 Returns a Mesh object generated from a VoxelModel object
 
     mesh1 = Mesh.fromVoxelModel(model1)
+
+***
 
 ### export(self, filename)
 
