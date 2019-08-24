@@ -9,7 +9,7 @@ Initialized from a model data array and xyz location coordinates. Each model als
         s = np.shape(model)
         self.components = np.zeros(s[:3])
 
-## Contents:
+## Contents
 1. [Class Methods](https://github.com/Team-Automata/Multi-Material-Manufacturing-Process-Planning-Tools/wiki/VoxelModel-Class-Methods)
 2. [Model Property Updates](https://github.com/Team-Automata/Multi-Material-Manufacturing-Process-Planning-Tools/wiki/Model-Property-Updates)
 3. [Isolation/Masking Operations](https://github.com/Team-Automata/Multi-Material-Manufacturing-Process-Planning-Tools/wiki/Isolation-and-Masking-Operations)
