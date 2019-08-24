@@ -14,3 +14,4 @@ Created as part of a research project with [IDEAlab](http://idealab.asu.edu) at 
 	5. [Material Interface Modification](https://github.com/Team-Automata/Multi-Material-Manufacturing-Process-Planning-Tools/wiki/Material-Interface-Modification)
 	6. [Cleanup Operations](https://github.com/Team-Automata/Multi-Material-Manufacturing-Process-Planning-Tools/wiki/Cleanup-Operations)
 	7. [Manufacturing Features](https://github.com/Team-Automata/Multi-Material-Manufacturing-Process-Planning-Tools/wiki/Manufacturing-Features)
+3. [Mesh](https://github.com/Team-Automata/Multi-Material-Manufacturing-Process-Planning-Tools/wiki/Mesh)
