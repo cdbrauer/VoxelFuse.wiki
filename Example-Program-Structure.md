@@ -1,4 +1,4 @@
-Template for creating new programs using this library,
+Template for creating new programs using this library.
 
 	# Import Libraries
 	import PyQt5.QtGui as qg
@@ -12,7 +12,7 @@ Template for creating new programs using this library,
 		app1 = qg.QApplication(sys.argv)
 
 		# Import Models
-		modelIn = VoxelModel.fromVoxFile(modelName)
+		modelIn = VoxelModel.fromVoxFile('model1.vox')
 
 		# Process Models
 		modelResult = modelIn
