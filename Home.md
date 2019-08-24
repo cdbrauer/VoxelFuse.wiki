@@ -4,7 +4,7 @@ This library provides a set of tools for processing 3D components requiring mult
 
 Created as part of a research project with [IDEAlab](http://idealab.asu.edu) at ASU.
 
-## Contents:
+## Contents
 1. [Setup](https://github.com/Team-Automata/Multi-Material-Manufacturing-Process-Planning-Tools/wiki/Setup)
 2. [Voxel Model](https://github.com/Team-Automata/Multi-Material-Manufacturing-Process-Planning-Tools/wiki/VoxelModel)
 	1. [Class Methods](https://github.com/Team-Automata/Multi-Material-Manufacturing-Process-Planning-Tools/wiki/VoxelModel-Class-Methods)
