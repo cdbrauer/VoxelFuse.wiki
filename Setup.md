@@ -1,23 +1,10 @@
 ## Installation
 
-This project uses Python 3 and requires the following libraries:
+The voxelfuse library can be installed using pip.
 
-- numpy
-- scipy.ndimage
-- pyqt5
-- pyqtgraph
-- pyopengl
-- py-vox-io
-- meshio
-- numba
+    pip3 install voxelfuse
 
-These can be installed from the requirements.txt file using pip by running the following command in the project directory:
-
-    pip3 install -r requirements.txt
-
-After cloning the repository, make sure that the following folder is accessible by Python. Depending on your IDE, this can be done by adding it to the system PATH variable or the project path settings.
-
-	C:\<clone directory>\Multi-Material-Manufacturing-Process-Planning-Tools\python\voxelbots
+To use the .stl file import commands/examples, [Gmsh](http://gmsh.info/) must also be installed.
 
 ## .vox File Generation
 If desired, input models can be created in a .vox file format to allow different materials to be specified in a single model.  This also speeds up import times. My process using [MagicaVoxel](https://ephtracy.github.io) is as follows:
