@@ -16,6 +16,6 @@ Apply a Gaussian blur with the defined radius to voxels that intersect with the 
 
 ### dither(self, radius=1)
 
-Apply a Gaussian blur with the defined radius to the entire model, then use a dithering algorithm to covert the result to distinct materials..
+Apply a Gaussian blur with the defined radius to the entire model, then use a dithering algorithm to covert the result to distinct materials.
 
 	model2 = model1.dither(5)
