@@ -20,7 +20,7 @@ Returns a model with only voxels that are included in a specific layer
 
 Returns a model with only voxels that have the specified component label. Labels must first be updated using the getComponents function.
 
-	model1.getComponents()
+    model1.getComponents()
     component3 = model1.isolateComponent(3)
 
 ***
@@ -28,6 +28,11 @@ Returns a model with only voxels that have the specified component label. Labels
 ### getUnoccupied(self)
 
 Returns a mask of voxels that are unoccupied. A material can be assigned to the mask using the setMaterial or setMaterialVector commands.
+
+This operation can also be applied using the ~ operator.
+
+	model2 = model1.getUnoccupied()
+	model2 = ~model1
 
 ***
 
