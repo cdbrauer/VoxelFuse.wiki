@@ -1,8 +1,8 @@
-## <img src="https://raw.githubusercontent.com/cdbrauer/VoxelFuse/master/logo.png" alt="VoxelFuse">
+## <img src="https://raw.githubusercontent.com/cdbrauer/VoxelFuse/master/images/logo.png" alt="VoxelFuse">
 
 The multi-material manufacturing toolkit.
 
-<img src="https://raw.githubusercontent.com/cdbrauer/VoxelFuse/master/main.png">
+<img src="https://raw.githubusercontent.com/cdbrauer/VoxelFuse/master/images/main.png">
 
 VoxelFuse provides a set of Python commands for importing, modifying, displaying, and exporting multi-material 3D model data.  This library allows scripts to be quickly created for processing different classes of models and generating the files needed to produce them.
 
