@@ -1,3 +1,5 @@
+_Current Wiki version: v1.0.3 - Newer releases may differ from the examples shown_
+
 ## <img src="https://raw.githubusercontent.com/cdbrauer/VoxelFuse/master/images/logo.png" alt="VoxelFuse">
 
 The multi-material manufacturing toolkit.
