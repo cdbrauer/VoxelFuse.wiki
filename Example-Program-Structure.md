@@ -3,9 +3,9 @@ Template for creating new programs using this library.
 	# Import Libraries
 	import PyQt5.QtGui as qg
 	import sys
-	from voxelbots.voxel_model import VoxelModel
-	from voxelbots.mesh import Mesh
-	from voxelbots.plot import Plot
+	from voxelfuse.voxel_model import VoxelModel
+	from voxelfuse.mesh import Mesh
+	from voxelfuse.plot import Plot
 
 	# Start Application
 	if __name__=='__main__':
